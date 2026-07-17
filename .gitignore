@@ -1,0 +1,6 @@
+.DS_Store
+*.saz
+*.pcap
+*.har
+*.log
+secure/config.php
